@@ -2191,7 +2191,7 @@ async function publishCourse(){
   var title=byId("courseTitleInput").value.trim(),mode=byId("courseAccessModeInput").value,price=byId("coursePriceInput").value.trim();
   if(!title){showAlert("courseBuilderAlert","اكتب اسم الكورس.");return}
   if(mode==="paid"&&(!price||Number(price)<=0)){showAlert("courseBuilderAlert","اكتب سعر الكورس المدفوع.");return}
-  if(!editId&&state.draftVideos.length<5){showAlert("courseBuilderAlert","يجب إضافة 5 فيديوهات على الأقل للكورس الجديد.");return}
+  if(!editId&&state.draftVideos.length<5){showAlert("courseBuilderAlert","يجب إضافة فيديو واحد على الأقل للكورس الجديد.");return}
   if(editId&&state.draftVideos.length<1){showAlert("courseBuilderAlert","يجب أن يحتوي الكورس على فيديو واحد على الأقل.");return}
 
   if(editId){
